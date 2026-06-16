@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pragya Mehta - IT Professional Resume</title>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background: #f4f6f9;
+    padding: 30px;
+    /* Ensure background colors print correctly */
+    -webkit-print-color-adjust: exact; 
+    print-color-adjust: exact;
+}
+
+/* Floating Action Buttons */
+.action-buttons {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    display: flex;
+    gap: 15px;
+    z-index: 1000;
+}
+
+.btn {
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+    transition: transform 0.2s;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+}
+
+.btn-whatsapp { background: #25D366; }
+.btn-print { background: #34495e; }
+
+.resume {
+    max-width: 900px;
+    margin: auto;
+    background: white;
+    display: flex;
+    box-shadow: 0 0 20px rgba(0,0,0,0.1);
+    min-height: 297mm; /* A4 height */
+}
+
+.left {
+    width: 35%;
+    background: #2c3e50;
+    color: white;
+    padding: 30px;
+}
+
+.right {
+    width: 65%;
+    padding: 30px;
+}
+
+/* CSS Logo Styling */
+.logo {
+    width: 120px;
+    height: 120px;
+    background: #3498db; /* Matches the blue accent color */
+    color: white;
+    border: 3px solid white;
+    margin: auto;
+    margin-bottom: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    border-radius: 50%; /* Makes it a perfect circle */
+    font-size: 42px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+h1 {
+    font-size: 28px;
+    margin-bottom: 5px;
+    text-align: center;
+}
+
+.subtitle {
+    color: #ecf0f1;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.section {
+    margin-bottom: 25px;
+}
+
+.section h2 {
+    font-size: 18px;
+    border-bottom: 2px solid #3498db;
+    padding-bottom: 5px;
+    margin-bottom: 10px;
+    color: #2c3e50;
+}
+
+.left h2 {
+    color: white;
+    border-bottom: 2px solid white;
+}
+
+ul {
+    padding-left: 20px;
+}
+
+li {
+    margin-bottom: 8px;
+}
+
+.contact p {
+    margin-bottom: 10px;
+    font-size: 14px;
+}
+
+.summary {
+    line-height: 1.6;
+}
+
+.edu-box {
+    background: #f8f9fa;
+    padding: 12px;
+    border-left: 4px solid #3498db;
+    border-radius: 5px;
+}
+
+.footer {
+    margin-top: 30px;
+}
+
+/* =========================================
+   Responsive Styling for Mobile/Tablets
+   ========================================= */
+@media screen and (max-width: 768px) {
+    body {
+        padding: 15px;
+        padding-bottom: 80px; /* Space for fixed buttons at bottom */
+    }
+
+    .resume {
+        flex-direction: column; /* Stacks left and right sections */
+        min-height: auto; /* Removes A4 height restriction */
+    }
+
+    .left, .right {
+        width: 100%; /* Full width on small screens */
+        padding: 20px;
+    }
+
+    .left ul {
+        text-align: left;
+        display: inline-block; /* Keeps bullet points aligned nicely */
+    }
+
+    .action-buttons {
+        top: auto;
+        bottom: 20px;
+        right: 50%;
+        transform: translateX(50%); /* Centers the buttons on mobile */
+        width: max-content;
+    }
+
+    .btn {
+        font-size: 14px;
+        padding: 8px 12px;
+    }
+}
+
+/* =========================================
+   Print Specific Styling
+   ========================================= */
+@media print {
+    @page {
+        size: A4;
+        margin: 0;
+    }
+    
+    body {
+        background: white;
+        padding: 0;
+    }
+    
+    .action-buttons {
+        display: none; /* Hide buttons when printing */
+    }
+    
+    .resume {
+        box-shadow: none;
+        width: 100%;
+        max-width: 100%;
+        height: 297mm;
+        /* Ensure it goes back to row layout for printing */
+        flex-direction: row; 
+    }
+    
+    .left {
+        width: 35%;
+        height: 297mm;
+    }
+
+    .right {
+        width: 65%;
+        height: 297mm;
+    }
+}
+</style>
+
+</head>
+<body>
+
+<div class="action-buttons">
+    <a href="https://wa.me/918320548305" target="_blank" class="btn btn-whatsapp">
+        <i class="fab fa-whatsapp"></i> WhatsApp
+    </a>
+    <button onclick="window.print()" class="btn btn-print">
+        <i class="fas fa-print"></i> Print
+    </button>
+</div>
+
+<div class="resume">
+
+    <div class="left">
+
+        <div class="logo">
+            PM
+        </div>
+
+        <h1>Pragya Mehta</h1>
+        <p class="subtitle">IT Support & Web Enthusiast</p>
+
+        <div class="section contact">
+            <h2>Contact</h2>
+            <p><i class="fas fa-phone-alt" style="margin-right: 5px;"></i> 8320548305</p>
+            <p><i class="fas fa-envelope" style="margin-right: 5px;"></i> pragyaj073@gmail.com</p>
+            <p><i class="fas fa-map-marker-alt" style="margin-right: 5px;"></i> Vadodara, Gujarat</p>
+        </div>
+
+        <div class="section">
+            <h2>Languages</h2>
+            <ul>
+                <li>English</li>
+                <li>Hindi</li>
+                <li>Gujarati</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h2>Strengths</h2>
+            <ul>
+                <li>Analytical Problem Solving</li>
+                <li>Quick Technical Learner</li>
+                <li>Systematic Troubleshooting</li>
+                <li>Adaptability</li>
+            </ul>
+        </div>
+
+    </div>
+
+    <div class="right">
+
+        <div class="section">
+            <h2>Professional Summary</h2>
+            <p class="summary">
+                Dedicated IT enthusiast currently pursuing a Bachelor of Computer Applications with a strong foundation in web technologies, computer networking, and system administration. Experienced in front-end development (HTML, CSS, JavaScript) and practical hardware troubleshooting. Aiming to leverage my technical knowledge and fast-learning capabilities in a dynamic IT Support or Data Center environment.
+            </p>
+        </div>
+
+        <div class="section">
+            <h2>Education</h2>
+            <div class="edu-box">
+                <strong>Bachelor of Computer Applications (BCA)</strong><br>
+                Distance Learning<br>
+                Status: Currently Pursuing
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>Technical Skills</h2>
+            <ul>
+                <li><strong>Web Development:</strong> HTML, CSS (Glassmorphism, 3D Effects), JavaScript</li>
+                <li><strong>System Administration:</strong> Windows Server 2022, Windows OS Troubleshooting</li>
+                <li><strong>Networking:</strong> Computer Networking fundamentals (CCNA concepts)</li>
+                <li><strong>Hardware:</strong> PC Assembly, Storage Configuration (NVMe SSDs), Boot Registry Repair</li>
+                <li><strong>Tools:</strong> Hiren's BootCD PE, Cisco Packet Tracer, Git/GitHub</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h2>Areas of Interest</h2>
+            <ul>
+                <li>Systems Administration & Network Security</li>
+                <li>Front-End Web Layouts & Design</li>
+                <li>Cloud Computing & Artificial Intelligence</li>
+            </ul>
+        </div>
+
+        <div class="footer">
+            <h2>Declaration</h2>
+            <p>
+                I hereby declare that the information provided above is true and correct to the best of my knowledge and belief.
+            </p>
+            <br>
+            <strong>Pragya Mehta</strong>
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>
